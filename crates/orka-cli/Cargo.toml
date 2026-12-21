@@ -39,7 +39,7 @@ tokio-tungstenite.workspace = true
 futures-util.workspace = true
 uuid.workspace = true
 base64.workspace = true
-viuer = "0.11"
+viuer = "0.13"
 image = { workspace = true, features = ["png", "jpeg"] }
 syntect = { version = "5", default-features = false, features = [
   "default-fancy",
@@ -63,7 +63,7 @@ regex.workspace = true
 redis.workspace = true
 qdrant-client.workspace = true
 url.workspace = true
-qrcode = "0.14"
+qrcode = "0.15"
 
 [dev-dependencies]
 tokio = { workspace = true, features = ["test-util", "macros"] }
