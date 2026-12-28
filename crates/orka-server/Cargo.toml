@@ -86,7 +86,7 @@ utoipa-swagger-ui.workspace = true
 async-trait.workspace = true
 dotenvy.workspace = true
 notify.workspace = true
-mimalloc = { version = "0.1", default-features = false }
+mimalloc = { version = "3.7", default-features = false }
 sd-notify = "0.5"
 deadpool-redis.workspace = true
 jsonwebtoken.workspace = true
@@ -99,7 +99,7 @@ mime_guess = "2"
 infer = "0.22"
 governor.workspace = true
 # 0.12 rewrites the document/page/layer API; export.rs uses the ops/page surface.
-printpdf = "0.12"
+printpdf = "0.14"
 
 [dev-dependencies]
 orka-core.workspace = true
